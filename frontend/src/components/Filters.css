@@ -1,0 +1,21 @@
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.title {
+  margin: 28px 0 22px;
+}
+.filters {
+  flex-wrap: wrap;
+}
+@media (max-width: 620px) {
+  .filters {
+    gap: 5px;
+  }
+}

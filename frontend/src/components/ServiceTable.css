@@ -1,0 +1,49 @@
+.table label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.table label {
+  background: white;
+  color: inherit;
+  border: 1px solid #d9e1e4;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 13px;
+}
+.table label input {
+  padding: 0;
+  border: 0;
+}
+.table table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  margin-top: 17px;
+  white-space: nowrap;
+}
+.table th,
+.table td {
+  padding: 14px 10px;
+  border-bottom: 1px solid #edf0f3;
+}
+.table th,
+.table td:first-child {
+  color: #647681;
+  font-size: 12px;
+}
+.table th {
+  background: #f6f9fa;
+}
+.table td:first-child,
+.table th:first-child {
+  text-align: left;
+}
+.table td button {
+  font-size: 14px;
+  font-weight: 600;
+  margin-right: 8px;
+}
+.table-scroll {
+  overflow-x: auto;
+}

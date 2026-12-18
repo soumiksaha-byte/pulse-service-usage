@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f5f7f9;
+  color: #162d36;
+  font:
+    14px "Segoe UI",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main {
+  max-width: 1240px;
+  padding: 0 4% 48px;
+  margin: auto;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+button {
+  color: #08786d;
+}
+button,
+select {
+  cursor: pointer;
+}
+input,
+select,
+button {
+  font: inherit;
+  border: none;
+  background: none;
+  padding: 0;
+}
+select,
+input {
+  background: white;
+  color: inherit;
+  border: 1px solid #d9e1e4;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 13px;
+}
+section {
+  border: 1px solid #dee5e9;
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+}
+h2 {
+  font-size: 18px;
+  margin: 0;
+  letter-spacing: -0.4px;
+}
+p {
+  line-height: 1.55;
+}
+button:hover {
+  text-decoration: underline;
+}
+@media (max-width: 620px) {
+  input,
+  select {
+    padding: 6px;
+  }
+}

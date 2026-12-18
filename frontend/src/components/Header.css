@@ -1,0 +1,31 @@
+header b,
+summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  height: 68px;
+  border-bottom: 1px solid #dce4e8;
+}
+header b {
+  font-size: 22px;
+  letter-spacing: -1px;
+}
+header svg {
+  color: #08786d;
+}
+details {
+  position: relative;
+}
+summary {
+  cursor: pointer;
+}
+details section {
+  position: absolute;
+  right: 0;
+  width: min(355px, 88vw);
+  z-index: 3;
+  line-height: 1.6;
+  box-shadow: 0 14px 30px #132f401a;
+}

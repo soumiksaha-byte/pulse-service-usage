@@ -1,0 +1,42 @@
+.chart strong {
+  color: #08786d;
+}
+.plot {
+  position: relative;
+  margin: 22px 14px 26px 54px;
+  height: 170px;
+  color: #657785;
+  font-size: 12px;
+}
+.plot svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.plot small {
+  position: absolute;
+  width: 100%;
+  border-top: 1px dashed #dae4e6;
+  text-indent: -54px;
+  line-height: 0;
+  font-size: 11px;
+}
+.plot footer span {
+  position: absolute;
+  top: 105%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+@media (max-width: 620px) {
+  .plot {
+    font-size: 10px;
+    margin-right: 8px;
+  }
+  .chart {
+    padding: 14px;
+  }
+  .plot footer span:nth-child(even) {
+    display: none;
+  }
+}

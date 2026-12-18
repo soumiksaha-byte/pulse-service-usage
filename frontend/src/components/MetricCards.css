@@ -1,0 +1,71 @@
+.cards {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.cards {
+  grid-template-columns: repeat(3, 1fr);
+}
+.cards button {
+  border: 1px solid #dee5e9;
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+}
+.cards button {
+  text-align: left;
+  color: #63747e;
+  font-size: 13px;
+}
+.cards button:hover,
+.cards button[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.cards svg {
+  float: right;
+  padding: 8px;
+  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 9%, white);
+}
+.cards span {
+  font-weight: 600;
+  font-size: 15px;
+}
+.cards b {
+  display: block;
+  color: #142f39;
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin: 9px 0 4px;
+}
+.cards button:hover {
+  text-decoration: none;
+}
+@media (max-width: 850px) {
+  .cards b {
+    font-size: 23px;
+  }
+  .cards svg {
+    display: none;
+  }
+  .cards button {
+    padding: 14px;
+  }
+}
+@media (max-width: 620px) {
+  .cards {
+    grid-template-columns: 100%;
+    gap: 8px;
+  }
+  .cards b {
+    float: right;
+    margin: 0;
+  }
+  .cards span {
+    display: block;
+  }
+}
